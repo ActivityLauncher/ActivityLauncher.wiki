@@ -1,1 +1,1 @@
-## [https://github.com/butzist/ActivityLauncher.wiki.git](https://github.com/butzist/ActivityLauncher.wiki.git)
+`**![https://github.com/butzist/ActivityLauncher.wiki.git](https://github.com/butzist/ActivityLauncher.wiki.git)**`## [https://github.com/butzist/ActivityLauncher.wiki.git] to(https://github.com/butzist/ActivityLauncher.wiki.git) to get a copy Android to the let go of it
